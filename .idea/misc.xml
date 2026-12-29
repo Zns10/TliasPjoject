@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component enabled="true" name="ExternalStorageConfigurationManager"/>
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/tlias-web-management/pom.xml"/>
+      </list>
+    </option>
+  </component>
+  <component default="true" languageLevel="JDK_25" name="ProjectRootManager" project-jdk-name="25" project-jdk-type="JavaSDK" version="2">
+    <output url="file://$PROJECT_DIR$/out"/>
+  </component>
+</project>
